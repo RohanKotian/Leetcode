@@ -109,6 +109,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/RohanKotian/Leetcode/tree/master/0743-network-delay-time) |
+| [2076-process-restricted-friend-requests](https://github.com/RohanKotian/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2360-longest-cycle-in-a-graph](https://github.com/RohanKotian/Leetcode/tree/master/2360-longest-cycle-in-a-graph) |
 | [3310-remove-methods-from-project](https://github.com/RohanKotian/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/RohanKotian/Leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -420,4 +421,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/RohanKotian/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/RohanKotian/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
