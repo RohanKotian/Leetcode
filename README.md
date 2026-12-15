@@ -25,6 +25,7 @@
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/RohanKotian/Leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/RohanKotian/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/RohanKotian/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/RohanKotian/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/RohanKotian/Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/RohanKotian/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/RohanKotian/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -207,6 +208,7 @@
 | ------- |
 | [0417-pacific-atlantic-water-flow](https://github.com/RohanKotian/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0743-network-delay-time](https://github.com/RohanKotian/Leetcode/tree/master/0743-network-delay-time) |
+| [1992-find-all-groups-of-farmland](https://github.com/RohanKotian/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2360-longest-cycle-in-a-graph](https://github.com/RohanKotian/Leetcode/tree/master/2360-longest-cycle-in-a-graph) |
 | [3310-remove-methods-from-project](https://github.com/RohanKotian/Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -216,6 +218,7 @@
 | [0322-coin-change](https://github.com/RohanKotian/Leetcode/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/RohanKotian/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0743-network-delay-time](https://github.com/RohanKotian/Leetcode/tree/master/0743-network-delay-time) |
+| [1992-find-all-groups-of-farmland](https://github.com/RohanKotian/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2360-longest-cycle-in-a-graph](https://github.com/RohanKotian/Leetcode/tree/master/2360-longest-cycle-in-a-graph) |
 | [3310-remove-methods-from-project](https://github.com/RohanKotian/Leetcode/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/RohanKotian/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -226,6 +229,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/RohanKotian/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0931-minimum-falling-path-sum](https://github.com/RohanKotian/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [1260-shift-2d-grid](https://github.com/RohanKotian/Leetcode/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/RohanKotian/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/RohanKotian/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3905-multi-source-flood-fill](https://github.com/RohanKotian/Leetcode/tree/master/3905-multi-source-flood-fill) |
 ## Simulation
