@@ -4,7 +4,6 @@ public:
     int dr[4] = {-1, 0, 1, 0};
     int dc[4] = {0, 1, 0, -1};
 
-    int sr, sc;
     int er, ec;
 
     void dfs(int r, int c, vector<vector<int>>& land){
@@ -28,11 +27,10 @@ public:
         for(int i=0; i<n; i++){
             for(int j=0; j<m; j++){
                 if(land[i][j] == 1){
-                    sr = i, sc = j;
                     er = i, ec = j;
                     dfs(i, j, land);
 
-                    res.push_back({sr, sc, er, ec});
+                    res.push_back({i, j, er, ec});
                 }
             }
         }
